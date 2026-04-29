@@ -1,0 +1,46 @@
+# Core LLM APIs
+openai
+mistralai
+
+# LangChain ecosystem
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langchain-text-splitters
+
+# Vector Database
+chromadb
+
+# Embeddings & tokenization
+tiktoken
+sentence-transformers
+
+# Environment variables
+python-dotenv
+
+# Data handling
+pandas
+numpy
+
+# File loaders (PDF, DOCX, etc.)
+pypdf
+unstructured
+python-docx
+
+# FastAPI (if you want API)
+fastapi
+uvicorn
+
+# Optional UI (if using Streamlit)
+streamlit
+
+# Utilities
+tqdm
+requests
+
+# Optional (better performance)
+faiss-cpu
+
+# Logging / debugging
+loguru
