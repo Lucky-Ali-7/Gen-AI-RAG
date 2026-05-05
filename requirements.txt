@@ -8,6 +8,10 @@ langchain-core
 langchain-community
 langchain-openai
 langchain-text-splitters
+langchain
+langchain-huggingface
+transformers
+huggingface-hub
 
 # Vector Database
 chromadb
