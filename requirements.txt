@@ -1,6 +1,7 @@
 # Core LLM APIs
 openai
 mistralai
+langchain_mistralai
 
 # LangChain ecosystem
 langchain
